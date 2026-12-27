@@ -315,12 +315,10 @@ Code is merged only after all checks pass
 
 This workflow improves software quality and supports modern DevOps practices.
 
-```
-
 ![Branch Protection](screenshots/Branch_Protection.png)
 ![Testing](screenshots/Testing_PR_Protection.png)
 ![Artifacts](screenshots/artifacts.png)
-![Tests](screenshots/run_tests.png)
+![Tests](screenshots/run%20tests.png)
 ![Failing Tests](screenshots/PR_blocked_by_failing_tests.png)
 ![Failed Workflow](screenshots/failed_workflow.png)
 
@@ -390,7 +388,7 @@ The following features are planned for future development and are open for contr
 | Real-Time Monitoring Dashboard | Future Release |
 | PostgreSQL Integration         | Future Release |
 
-Contributors are encouraged to review open issues, select a task, and submit a pull request following the guidelines in  [CONTRIBUTION.md](CONTRIBUTING.md)
+Contributors are encouraged to review open issues, select a task, and submit a pull request following the guidelines in  [CONTRIBUTING.md](CONTRIBUTING.md)
 
 ## Author
 
